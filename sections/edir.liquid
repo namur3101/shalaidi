@@ -1,0 +1,730 @@
+{% assign section_id = 'shalaidi-slideshow-' | append: section.id %}
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  #{{ section_id }} {
+    position: relative !important;
+    width: 100% !important;
+    overflow: hidden !important;
+    background: {{ section.settings.bg_color }} !important;
+    font-family: 'Jost', sans-serif !important;
+  }
+
+  #{{ section_id }} .ssh-track {
+    display: flex !important;
+    transition: transform 0.7s cubic-bezier(0.77, 0, 0.18, 1) !important;
+    will-change: transform !important;
+  }
+
+  #{{ section_id }} .ssh-slide {
+    min-width: 100% !important;
+    width: 100% !important;
+    position: relative !important;
+    overflow: hidden !important;
+    height: {{ section.settings.height }}px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  #{{ section_id }} .ssh-slide-img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  #{{ section_id }} .ssh-overlay {
+    position: absolute !important;
+    inset: 0 !important;
+  }
+
+  #{{ section_id }} .ssh-inner {
+    position: relative !important;
+    z-index: 2 !important;
+    width: 100% !important;
+    max-width: 1600px !important;
+    margin: 0 auto !important;
+    padding: 0 48px !important;
+    box-sizing: border-box !important;
+  }
+
+  #{{ section_id }} .ssh-content {
+    max-width: {{ section.settings.content_width }}px !important;
+  }
+
+  #{{ section_id }} .ssh-eyebrow {
+    display: inline-block !important;
+    font-family: 'Jost', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    letter-spacing: 3px !important;
+    text-transform: uppercase !important;
+    margin-bottom: 18px !important;
+    padding: 6px 14px !important;
+    border-radius: 2px !important;
+  }
+
+  #{{ section_id }} .ssh-heading {
+    font-family: 'DM Serif Display', serif !important;
+    font-weight: 400 !important;
+    line-height: 1.1 !important;
+    margin: 0 0 20px !important;
+    letter-spacing: -0.5px !important;
+  }
+
+  #{{ section_id }} .ssh-subtext {
+    font-family: 'Jost', sans-serif !important;
+    font-weight: 300 !important;
+    line-height: 1.7 !important;
+    margin: 0 0 36px !important;
+    letter-spacing: 0.2px !important;
+  }
+
+  #{{ section_id }} .ssh-buttons {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 14px !important;
+    align-items: center !important;
+  }
+
+  #{{ section_id }} .ssh-btn-primary {
+    display: inline-block !important;
+    font-family: 'Jost', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    padding: 15px 36px !important;
+    border-radius: 2px !important;
+    text-decoration: none !important;
+    transition: opacity 0.25s ease, transform 0.25s ease !important;
+    cursor: pointer !important;
+    border: none !important;
+  }
+
+  #{{ section_id }} .ssh-btn-primary:hover {
+    opacity: 0.88 !important;
+    transform: translateY(-1px) !important;
+  }
+
+  #{{ section_id }} .ssh-btn-secondary {
+    display: inline-block !important;
+    font-family: 'Jost', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    padding: 14px 36px !important;
+    border-radius: 2px !important;
+    text-decoration: none !important;
+    transition: opacity 0.25s ease !important;
+    cursor: pointer !important;
+    background: transparent !important;
+    border-width: 1.5px !important;
+    border-style: solid !important;
+  }
+
+  #{{ section_id }} .ssh-btn-secondary:hover {
+    opacity: 0.75 !important;
+  }
+
+  #{{ section_id }} .ssh-controls {
+    position: absolute !important;
+    bottom: {{ section.settings.dots_bottom }}px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    z-index: 10 !important;
+    display: flex !important;
+    gap: 10px !important;
+    align-items: center !important;
+  }
+
+  #{{ section_id }} .ssh-dot {
+    width: 8px !important;
+    height: 8px !important;
+    border-radius: 50% !important;
+    border: none !important;
+    padding: 0 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    opacity: 0.45 !important;
+    background: {{ section.settings.dots_color }} !important;
+  }
+
+  #{{ section_id }} .ssh-dot.active {
+    opacity: 1 !important;
+    width: 28px !important;
+    border-radius: 4px !important;
+  }
+
+  #{{ section_id }} .ssh-arrow {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    z-index: 10 !important;
+    width: 50px !important;
+    height: 50px !important;
+    border-radius: 50% !important;
+    border: 1.5px solid {{ section.settings.arrow_border_color }} !important;
+    background: {{ section.settings.arrow_bg_color }} !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: background 0.25s ease, opacity 0.25s ease !important;
+    opacity: {{ section.settings.show_arrows | ternary: '1', '0' }} !important;
+    pointer-events: {{ section.settings.show_arrows | ternary: 'auto', 'none' }} !important;
+  }
+
+  #{{ section_id }} .ssh-arrow:hover {
+    background: {{ section.settings.arrow_bg_hover }} !important;
+  }
+
+  #{{ section_id }} .ssh-arrow-prev {
+    left: 28px !important;
+  }
+
+  #{{ section_id }} .ssh-arrow-next {
+    right: 28px !important;
+  }
+
+  #{{ section_id }} .ssh-arrow svg {
+    width: 18px !important;
+    height: 18px !important;
+    stroke: {{ section.settings.arrow_icon_color }} !important;
+    fill: none !important;
+    stroke-width: 1.5 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+  }
+
+  @media (max-width: 768px) {
+    #{{ section_id }} .ssh-slide {
+      height: {{ section.settings.height_mobile }}px !important;
+    }
+    #{{ section_id }} .ssh-inner {
+      padding: 0 24px !important;
+    }
+    #{{ section_id }} .ssh-heading {
+      font-size: {{ section.settings.heading_size_mobile }}px !important;
+    }
+    #{{ section_id }} .ssh-arrow {
+      display: none !important;
+    }
+  }
+</style>
+
+<section id="{{ section_id }}" data-autoplay="{{ section.settings.autoplay }}" data-speed="{{ section.settings.autoplay_speed }}">
+  <div class="ssh-track" id="{{ section_id }}-track">
+    {% for block in section.blocks %}
+      {% assign align_class = block.settings.text_align %}
+      <div class="ssh-slide" {{ block.shopify_attributes }}>
+        {% if block.settings.image != blank %}
+          <img
+            class="ssh-slide-img"
+            src="{{ block.settings.image | image_url: width: 2400 }}"
+            alt="{{ block.settings.image.alt | escape }}"
+            loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"
+            width="{{ block.settings.image.width }}"
+            height="{{ block.settings.image.height }}"
+          >
+        {% else %}
+          <div class="ssh-slide-img" style="background: {{ block.settings.fallback_bg }} !important;"></div>
+        {% endif %}
+
+        <div class="ssh-overlay" style="background: {{ block.settings.overlay_color }} !important; opacity: {{ block.settings.overlay_opacity | divided_by: 100.0 }} !important;"></div>
+
+        <div class="ssh-inner" style="text-align: {{ align_class }} !important;">
+          <div class="ssh-content" style="{% if align_class == 'center' %}margin: 0 auto !important;{% elsif align_class == 'right' %}margin-left: auto !important;{% endif %}">
+            {% if block.settings.eyebrow != blank %}
+              <span class="ssh-eyebrow" style="background: {{ block.settings.eyebrow_bg }} !important; color: {{ block.settings.eyebrow_color }} !important;">
+                {{ block.settings.eyebrow }}
+              </span>
+            {% endif %}
+
+            {% if block.settings.heading != blank %}
+              <h2 class="ssh-heading" style="font-size: {{ block.settings.heading_size }}px !important; color: {{ block.settings.heading_color }} !important;">
+                {{ block.settings.heading }}
+              </h2>
+            {% endif %}
+
+            {% if block.settings.subtext != blank %}
+              <p class="ssh-subtext" style="font-size: {{ block.settings.subtext_size }}px !important; color: {{ block.settings.subtext_color }} !important; max-width: {{ block.settings.subtext_max_width }}px !important;">
+                {{ block.settings.subtext }}
+              </p>
+            {% endif %}
+
+            {% if block.settings.btn1_label != blank or block.settings.btn2_label != blank %}
+              <div class="ssh-buttons" style="justify-content: {% if align_class == 'center' %}center{% elsif align_class == 'right' %}flex-end{% else %}flex-start{% endif %} !important;">
+                {% if block.settings.btn1_label != blank %}
+                  <a href="{{ block.settings.btn1_url }}" class="ssh-btn-primary" style="background: {{ block.settings.btn1_bg }} !important; color: {{ block.settings.btn1_text_color }} !important;">
+                    {{ block.settings.btn1_label }}
+                  </a>
+                {% endif %}
+                {% if block.settings.btn2_label != blank %}
+                  <a href="{{ block.settings.btn2_url }}" class="ssh-btn-secondary" style="color: {{ block.settings.btn2_text_color }} !important; border-color: {{ block.settings.btn2_border_color }} !important;">
+                    {{ block.settings.btn2_label }}
+                  </a>
+                {% endif %}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+
+  {% if section.blocks.size > 1 %}
+    <button class="ssh-arrow ssh-arrow-prev" id="{{ section_id }}-prev" aria-label="Anterior">
+      <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="ssh-arrow ssh-arrow-next" id="{{ section_id }}-next" aria-label="Siguiente">
+      <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+
+    {% if section.settings.show_dots %}
+      <div class="ssh-controls" id="{{ section_id }}-dots">
+        {% for block in section.blocks %}
+          <button class="ssh-dot {% if forloop.first %}active{% endif %}" data-index="{{ forloop.index0 }}" aria-label="Diapositiva {{ forloop.index }}"></button>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endif %}
+</section>
+
+<script>
+(function() {
+  var el = document.getElementById('{{ section_id }}');
+  if (!el) return;
+
+  var track = document.getElementById('{{ section_id }}-track');
+  var prev = document.getElementById('{{ section_id }}-prev');
+  var next = document.getElementById('{{ section_id }}-next');
+  var dotsEl = document.getElementById('{{ section_id }}-dots');
+  var total = {{ section.blocks.size }};
+  var current = 0;
+  var autoplay = el.dataset.autoplay === 'true';
+  var speed = parseInt(el.dataset.speed) || 5000;
+  var timer = null;
+
+  function goTo(n) {
+    current = (n + total) % total;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    if (dotsEl) {
+      dotsEl.querySelectorAll('.ssh-dot').forEach(function(d, i) {
+        d.classList.toggle('active', i === current);
+      });
+    }
+  }
+
+  function startAuto() {
+    if (!autoplay || total < 2) return;
+    timer = setInterval(function() { goTo(current + 1); }, speed);
+  }
+
+  function stopAuto() {
+    clearInterval(timer);
+  }
+
+  if (prev) prev.addEventListener('click', function() { stopAuto(); goTo(current - 1); startAuto(); });
+  if (next) next.addEventListener('click', function() { stopAuto(); goTo(current + 1); startAuto(); });
+
+  if (dotsEl) {
+    dotsEl.querySelectorAll('.ssh-dot').forEach(function(d) {
+      d.addEventListener('click', function() {
+        stopAuto();
+        goTo(parseInt(this.dataset.index));
+        startAuto();
+      });
+    });
+  }
+
+  var startX = 0;
+  el.addEventListener('touchstart', function(e) { startX = e.touches[0].clientX; }, { passive: true });
+  el.addEventListener('touchend', function(e) {
+    var diff = startX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 40) {
+      stopAuto();
+      goTo(diff > 0 ? current + 1 : current - 1);
+      startAuto();
+    }
+  });
+
+  startAuto();
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Slideshow Shalaidi",
+  "tag": "section",
+  "class": "shalaidi-slideshow-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Dimensiones"
+    },
+    {
+      "type": "range",
+      "id": "height",
+      "label": "Altura del banner (escritorio)",
+      "min": 300,
+      "max": 900,
+      "step": 10,
+      "unit": "px",
+      "default": 680
+    },
+    {
+      "type": "range",
+      "id": "height_mobile",
+      "label": "Altura del banner (móvil)",
+      "min": 280,
+      "max": 700,
+      "step": 10,
+      "unit": "px",
+      "default": 480
+    },
+    {
+      "type": "range",
+      "id": "content_width",
+      "label": "Ancho máximo del contenido",
+      "min": 300,
+      "max": 900,
+      "step": 10,
+      "unit": "px",
+      "default": 620
+    },
+    {
+      "type": "header",
+      "content": "Fondo de sección"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Color de fondo",
+      "default": "#FAF7F2"
+    },
+    {
+      "type": "header",
+      "content": "Flechas de navegación"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_arrows",
+      "label": "Mostrar flechas",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "arrow_bg_color",
+      "label": "Fondo de flecha",
+      "default": "rgba(250,247,242,0.15)"
+    },
+    {
+      "type": "color",
+      "id": "arrow_bg_hover",
+      "label": "Fondo de flecha (hover)",
+      "default": "rgba(250,247,242,0.35)"
+    },
+    {
+      "type": "color",
+      "id": "arrow_border_color",
+      "label": "Borde de flecha",
+      "default": "#FAF7F2"
+    },
+    {
+      "type": "color",
+      "id": "arrow_icon_color",
+      "label": "Color del ícono de flecha",
+      "default": "#FAF7F2"
+    },
+    {
+      "type": "header",
+      "content": "Puntos indicadores"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_dots",
+      "label": "Mostrar puntos",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "dots_color",
+      "label": "Color de los puntos",
+      "default": "#FAF7F2"
+    },
+    {
+      "type": "range",
+      "id": "dots_bottom",
+      "label": "Distancia desde abajo",
+      "min": 16,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "default": 28
+    },
+    {
+      "type": "header",
+      "content": "Autoplay"
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Activar autoplay",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "autoplay_speed",
+      "label": "Velocidad (ms)",
+      "min": 2000,
+      "max": 9500,
+      "step": 500,
+      "unit": "ms",
+      "default": 5000
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Diapositiva",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Imagen"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Imagen de fondo"
+        },
+        {
+          "type": "color",
+          "id": "fallback_bg",
+          "label": "Color si no hay imagen",
+          "default": "#E9DDCB"
+        },
+        {
+          "type": "header",
+          "content": "Superposición"
+        },
+        {
+          "type": "color",
+          "id": "overlay_color",
+          "label": "Color de superposición",
+          "default": "#4A2F25"
+        },
+        {
+          "type": "range",
+          "id": "overlay_opacity",
+          "label": "Opacidad de superposición",
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "unit": "%",
+          "default": 40
+        },
+        {
+          "type": "header",
+          "content": "Alineación"
+        },
+        {
+          "type": "select",
+          "id": "text_align",
+          "label": "Alineación del contenido",
+          "options": [
+            { "value": "left", "label": "Izquierda" },
+            { "value": "center", "label": "Centro" },
+            { "value": "right", "label": "Derecha" }
+          ],
+          "default": "left"
+        },
+        {
+          "type": "header",
+          "content": "Etiqueta superior"
+        },
+        {
+          "type": "text",
+          "id": "eyebrow",
+          "label": "Texto de etiqueta",
+          "default": "Nueva colección"
+        },
+        {
+          "type": "color",
+          "id": "eyebrow_bg",
+          "label": "Fondo de etiqueta",
+          "default": "#D9A55A"
+        },
+        {
+          "type": "color",
+          "id": "eyebrow_color",
+          "label": "Color de texto de etiqueta",
+          "default": "#FAF7F2"
+        },
+        {
+          "type": "header",
+          "content": "Título"
+        },
+        {
+          "type": "textarea",
+          "id": "heading",
+          "label": "Título",
+          "default": "Todo para consentir a quien más te amas"
+        },
+        {
+          "type": "range",
+          "id": "heading_size",
+          "label": "Tamaño del título (escritorio)",
+          "min": 28,
+          "max": 96,
+          "step": 2,
+          "unit": "px",
+          "default": 62
+        },
+        {
+          "type": "range",
+          "id": "heading_size_mobile",
+          "label": "Tamaño del título (móvil)",
+          "min": 24,
+          "max": 64,
+          "step": 2,
+          "unit": "px",
+          "default": 36
+        },
+        {
+          "type": "color",
+          "id": "heading_color",
+          "label": "Color del título",
+          "default": "#FAF7F2"
+        },
+        {
+          "type": "header",
+          "content": "Subtexto"
+        },
+        {
+          "type": "textarea",
+          "id": "subtext",
+          "label": "Subtexto",
+          "default": "Productos cuidadosamente seleccionados para el bienestar de tu mascota."
+        },
+        {
+          "type": "range",
+          "id": "subtext_size",
+          "label": "Tamaño del subtexto",
+          "min": 12,
+          "max": 24,
+          "step": 1,
+          "unit": "px",
+          "default": 16
+        },
+        {
+          "type": "range",
+          "id": "subtext_max_width",
+          "label": "Ancho máximo del subtexto",
+          "min": 200,
+          "max": 700,
+          "step": 10,
+          "unit": "px",
+          "default": 460
+        },
+        {
+          "type": "color",
+          "id": "subtext_color",
+          "label": "Color del subtexto",
+          "default": "#E9DDCB"
+        },
+        {
+          "type": "header",
+          "content": "Botón principal"
+        },
+        {
+          "type": "text",
+          "id": "btn1_label",
+          "label": "Texto del botón principal",
+          "default": "Explorar colección"
+        },
+        {
+          "type": "url",
+          "id": "btn1_url",
+          "label": "Enlace del botón principal"
+        },
+        {
+          "type": "color",
+          "id": "btn1_bg",
+          "label": "Fondo del botón principal",
+          "default": "#7BCBCC"
+        },
+        {
+          "type": "color",
+          "id": "btn1_text_color",
+          "label": "Texto del botón principal",
+          "default": "#FAF7F2"
+        },
+        {
+          "type": "header",
+          "content": "Botón secundario"
+        },
+        {
+          "type": "text",
+          "id": "btn2_label",
+          "label": "Texto del botón secundario"
+        },
+        {
+          "type": "url",
+          "id": "btn2_url",
+          "label": "Enlace del botón secundario"
+        },
+        {
+          "type": "color",
+          "id": "btn2_text_color",
+          "label": "Texto del botón secundario",
+          "default": "#FAF7F2"
+        },
+        {
+          "type": "color",
+          "id": "btn2_border_color",
+          "label": "Borde del botón secundario",
+          "default": "#FAF7F2"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Slideshow Shalaidi",
+      "blocks": [
+        {
+          "type": "slide",
+          "settings": {
+            "eyebrow": "Nueva colección",
+            "heading": "Todo para consentir a quien más te amas",
+            "subtext": "Productos cuidadosamente seleccionados para el bienestar de tu mascota.",
+            "btn1_label": "Explorar colección",
+            "overlay_opacity": 40,
+            "text_align": "left"
+          }
+        },
+        {
+          "type": "slide",
+          "settings": {
+            "eyebrow": "Edición limitada",
+            "heading": "Lujo tranquilo para mascotas amadas",
+            "subtext": "Cada detalle pensado con amor y elegancia.",
+            "btn1_label": "Ver productos",
+            "overlay_opacity": 35,
+            "text_align": "center"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
