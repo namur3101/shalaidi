@@ -1,0 +1,101 @@
+{{ 'calm-landing.css' | asset_url | stylesheet_tag }}
+
+<section class="calm-section calm-how">
+  <div class="calm-container">
+
+    <div class="calm-how__header">
+      <span class="calm-eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="calm-h2" style="margin-top: 12px;">{{ section.settings.heading }}</h2>
+      {%- if section.settings.subtext != blank -%}
+        <p class="calm-lead" style="margin-top: 12px;">{{ section.settings.subtext }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="calm-how__steps">
+      {%- for block in section.blocks -%}
+        <div class="calm-how__step" {{ block.shopify_attributes }}>
+          <span class="calm-how__number">{{ forloop.index }}</span>
+          <div class="calm-how__step-title">{{ block.settings.title }}</div>
+          <p class="calm-body">{{ block.settings.text }}</p>
+        </div>
+      {%- endfor -%}
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Calm · How It Works",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Tan simple como el amor"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Cómo Funciona en 3 Pasos"
+    },
+    {
+      "type": "textarea",
+      "id": "subtext",
+      "label": "Subtext",
+      "default": "No requiere configuración especial ni conocimientos técnicos. Solo amor y un collar."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Step title",
+          "default": "Coloca y Ajusta"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Step description",
+          "default": "Desliza el collar alrededor de su cuello dejando el espacio cómodo de dos dedos entre el collar y la piel."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Calm · How It Works",
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Coloca y Ajusta",
+            "text": "Desliza el collar alrededor de su cuello dejando el espacio cómodo de dos dedos entre el collar y la piel."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Corta el Excedente",
+            "text": "Retira con tijeras la sección sobrante para una estética limpia y pulcra, dejando el collar perfectamente ajustado."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Permite que Actúe",
+            "text": "El calor natural de su cuerpo iniciará la liberación de calma en menos de una hora. Sin esperas largas ni configuraciones adicionales."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

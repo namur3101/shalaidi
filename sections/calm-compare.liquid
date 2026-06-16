@@ -1,0 +1,133 @@
+{{ 'calm-landing.css' | asset_url | stylesheet_tag }}
+
+<section class="calm-section calm-compare">
+  <div class="calm-container">
+
+    <div class="calm-compare__header">
+      <span class="calm-eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="calm-h2" style="margin-top: 12px;">{{ section.settings.heading }}</h2>
+    </div>
+
+    <div class="calm-compare__wrap">
+      <table class="calm-compare__table">
+        <thead>
+          <tr>
+            <th style="text-align: left;">{{ section.settings.col_feature }}</th>
+            <th>{{ section.settings.col_us }}</th>
+            <th>{{ section.settings.col_others }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- for block in section.blocks -%}
+            <tr {{ block.shopify_attributes }}>
+              <td>{{ block.settings.label }}</td>
+              <td>
+                {%- if block.settings.us -%}
+                  <span class="calm-compare__yes">
+                    <svg viewBox="0 0 12 12"><polyline points="1.5 6 4.5 9 10.5 3"/></svg>
+                  </span>
+                {%- else -%}
+                  <span class="calm-compare__no">
+                    <svg viewBox="0 0 10 10"><line x1="2" y1="2" x2="8" y2="8"/><line x1="8" y1="2" x2="2" y2="8"/></svg>
+                  </span>
+                {%- endif -%}
+              </td>
+              <td>
+                {%- if block.settings.others -%}
+                  <span class="calm-compare__yes">
+                    <svg viewBox="0 0 12 12"><polyline points="1.5 6 4.5 9 10.5 3"/></svg>
+                  </span>
+                {%- else -%}
+                  <span class="calm-compare__no">
+                    <svg viewBox="0 0 10 10"><line x1="2" y1="2" x2="8" y2="8"/><line x1="8" y1="2" x2="2" y2="8"/></svg>
+                  </span>
+                {%- endif -%}
+              </td>
+            </tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Calm · Comparison",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "La diferencia es clara"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "No todos los collares son iguales."
+    },
+    {
+      "type": "text",
+      "id": "col_feature",
+      "label": "Feature column header",
+      "default": "Característica"
+    },
+    {
+      "type": "text",
+      "id": "col_us",
+      "label": "Our brand column header",
+      "default": "Collar de Calma"
+    },
+    {
+      "type": "text",
+      "id": "col_others",
+      "label": "Others column header",
+      "default": "Genéricos"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Comparison row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Feature",
+          "default": "Tecnología DAP certificada"
+        },
+        {
+          "type": "checkbox",
+          "id": "us",
+          "label": "Our brand has it",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "others",
+          "label": "Others have it",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Calm · Comparison",
+      "blocks": [
+        { "type": "row", "settings": { "label": "Tecnología DAP con feromonas análogas a las maternas", "us": true, "others": false } },
+        { "type": "row", "settings": { "label": "Efecto continuo 30 días sin recambios", "us": true, "others": false } },
+        { "type": "row", "settings": { "label": "Materiales hipoalergénicos de grado médico", "us": true, "others": false } },
+        { "type": "row", "settings": { "label": "Diseño estético apto para el hogar", "us": true, "others": false } },
+        { "type": "row", "settings": { "label": "Resistente al agua certificado", "us": true, "others": false } },
+        { "type": "row", "settings": { "label": "Sin sedantes ni fármacos", "us": true, "others": true } },
+        { "type": "row", "settings": { "label": "Embalaje premium ecológico", "us": true, "others": false } }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,130 @@
+{{ 'calm-landing.css' | asset_url | stylesheet_tag }}
+
+<section class="calm-section calm-problem">
+  <div class="calm-container">
+
+    <div class="calm-problem__header">
+      <span class="calm-eyebrow">{{ section.settings.eyebrow }}</span>
+      <p class="calm-problem__question">{{ section.settings.heading }}</p>
+      {%- if section.settings.subtext != blank -%}
+        <p class="calm-body" style="margin-top: 12px;">{{ section.settings.subtext }}</p>
+      {%- endif -%}
+    </div>
+
+    {%- if section.blocks.size > 0 -%}
+      <div class="calm-problem__grid">
+        {%- for block in section.blocks -%}
+          <div class="calm-problem__card" {{ block.shopify_attributes }}>
+
+            <div class="calm-problem__icon">
+              {%- case block.settings.icon -%}
+                {%- when 'door' -%}
+                  <svg viewBox="0 0 24 24"><path d="M3 9.5L12 4l9 5.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5z"/><path d="M9 21V12h6v9"/></svg>
+                {%- when 'storm' -%}
+                  <svg viewBox="0 0 24 24"><path d="M19 16.9A5 5 0 0018 7h-1.26A8 8 0 104 15.25"/><polyline points="16 16 12 20 8 16"/><line x1="12" y1="12" x2="12" y2="20"/></svg>
+                {%- when 'heart' -%}
+                  <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                {%- else -%}
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              {%- endcase -%}
+            </div>
+
+            <h3 class="calm-h3">{{ block.settings.title }}</h3>
+            <p class="calm-body">{{ block.settings.text }}</p>
+          </div>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Calm · Problem",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "¿Lo reconoces?"
+    },
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Italic question heading",
+      "default": "¿Sientes que su corazón se acelera cuando te preparas para salir?"
+    },
+    {
+      "type": "textarea",
+      "id": "subtext",
+      "label": "Subtext (optional)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Problem card",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            { "value": "door",  "label": "Door / Separation" },
+            { "value": "storm", "label": "Storm / Noise" },
+            { "value": "heart", "label": "Heart / Stress" },
+            { "value": "info",  "label": "Info" }
+          ],
+          "default": "door"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "La ausencia"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Description",
+          "default": "Tu perro llora, ladra y camina inquieto cada vez que te ve prepararte para salir. Su angustia llena la casa incluso cuando ya no estás."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Calm · Problem",
+      "blocks": [
+        {
+          "type": "card",
+          "settings": {
+            "icon": "door",
+            "title": "La ausencia",
+            "text": "Tu perro llora, ladra y camina inquieto cada vez que te ve prepararte para salir. Su angustia llena la casa incluso cuando ya no estás."
+          }
+        },
+        {
+          "type": "card",
+          "settings": {
+            "icon": "storm",
+            "title": "Los estruendos",
+            "text": "Tormentas, fuegos artificiales, ruidos inesperados lo hacen temblar incontrolablemente. Busca refugio bajo la cama sin encontrar calma."
+          }
+        },
+        {
+          "type": "card",
+          "settings": {
+            "icon": "heart",
+            "title": "El estrés cotidiano",
+            "text": "Cambios de entorno, adopciones recientes o hiperactividad sostenida que agota tanto a tu compañero como a ti. Ambos merecen armonía."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

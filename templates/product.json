@@ -1,1 +1,347 @@
-{"sections":{"related-products":{"type":"related-products","disabled":true,"settings":{"heading":"You may also like","heading_size":"h2","products_to_show":4,"columns_desktop":4,"color_scheme":"scheme-1","image_ratio":"square","image_shape":"default","show_secondary_image":true,"show_vendor":false,"show_rating":false,"columns_mobile":"2","padding_top":36,"padding_bottom":28}},"main":{"type":"main-product","blocks":{"title":{"type":"title","settings":{"text_size":"h2","title_alignment":"left","uppercase_title":false,"margin_top":0,"margin_bottom":3}},"rating_stars_KqJMmE":{"type":"rating_stars","settings":{"rating":4.8,"star_color":"#f5c05c","bg_stars_style":"full","bg_star_color":"#ececec","label":"(345 Reviews)","size":12,"alignment":"flex-start","margin_top":0,"margin_bottom":12}},"price":{"type":"price","settings":{"layout":"price_second","price_color":"text","compare_price_color":"accent-1","hide_sale_badge":true,"margin_top":15,"margin_bottom":15}},"variant_picker":{"type":"variant_picker","settings":{"picker_types":"swatches, pills","custom_labels":"[name]","swatches_custom_colors":"image_alt","swatches_custom_colors_list":"#000000, #D1DD1D, #0000FF, #FFCC00","margin_top":0,"margin_bottom":0}},"emoji_benefits_xFGiTn":{"type":"emoji_benefits","settings":{"benefits":"<p>✂️ Multi-Functional Tool<br\/><br\/>⚡ Powerful <br\/><br\/>🎨 Stylish <\/p>","margin_top":15,"margin_bottom":15}},"quantity_selector":{"type":"quantity_selector","settings":{"enable_quantity_discounts":true,"headline":"Bundle & Save here","preselected":"option_4","display_badge":"option_3","badge_text":"Most Popular","enable_variant_selectors":true,"color_scheme":"outline-button","option_1_quantity":2,"option_1_label":"","option_1_benefit":"","option_1_caption":"You save [amount_saved]","option_1_percentage_off_text":"20","option_1_fixed_amount_off":"0","option_1_compare_price":"price","option_2_quantity":3,"option_2_label":"","option_2_benefit":"","option_2_caption":"You save [amount_saved]","option_2_percentage_off_text":"0","option_2_fixed_amount_off":"0","option_2_compare_price":"compare_price","option_3_quantity":4,"option_3_label":"","option_3_benefit":"","option_3_caption":"You save [amount_saved]","option_3_percentage_off_text":"0","option_3_fixed_amount_off":"0","option_3_compare_price":"compare_price","option_4_quantity":4,"option_4_label":"","option_4_benefit":"","option_4_caption":"You save [amount_saved]","option_4_percentage_off_text":"","option_4_fixed_amount_off":"","option_4_compare_price":"compare_price","margin_top":15,"margin_bottom":15}},"buy_buttons":{"type":"buy_buttons","settings":{"show_dynamic_checkout":true,"skip_cart":false,"uppercase_text":false,"enable_custom_color":false,"custom_color":"#6d388b","margin_top":0,"margin_bottom":0,"alignment":"center"}},"payment_badges_NNJJTd":{"type":"payment_badges","settings":{"enabled_payment_types":"american_express, apple_pay, bitcoin, google_pay, ideal, jcb, klarna, litecoin, maestro, master, paypal, shopify_pay, sofort, unionpay, visa","margin_top":6,"margin_bottom":6}},"estimated_shipping_jccxdG":{"type":"estimated_shipping","settings":{"display_icon":true,"icon_size":"small","icon_alignment":"middle","message":"<p>Get it between <strong>[start_date]<\/strong> and <strong>[end_date]<\/strong>.<\/p>","min_shipping_days":10,"max_shipping_days":20,"date_format":"day_mm_dd","days_labels":"Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday","months_labels":"January, February, March, April, May, June, July, August, September, October, November, December","margin_top":15,"margin_bottom":15}},"reviews_wbqVgr":{"type":"reviews","settings":{"display_stars":true,"star_color":"#ffcc00","avatar_alignment":"top","author_1":"Valeriia","text_1":"<p>I’ve been ordering from this pet store for months, and I’m always amazed by how quickly my items arrive! Whether it’s food, toys, or accessories, my order is always on my doorstep within a day or two. The fast delivery is a game changer for me, especially when I run low on supplies for my furry friend!<\/p>","author_2":"Yuval","text_2":"<p>Every time I’ve contacted customer service at this store, I’ve had an incredible experience. The team is professional, understanding, and always eager to help with any issue or question I have. I genuinely feel like they care about my pets’ needs and go above and beyond to ensure I’m satisfied.<\/p>","author_3":"Alex","text_3":"<p>The staff at this pet store is absolutely wonderful! From the moment I walked in, they greeted me with smiles and were so helpful in guiding me to the best products for my dog. You can tell they truly love animals, and their enthusiasm makes every visit enjoyable. I wouldn’t go anywhere else!<\/p>","margin_top":18,"margin_bottom":18}}},"block_order":["title","rating_stars_KqJMmE","price","variant_picker","emoji_benefits_xFGiTn","quantity_selector","buy_buttons","payment_badges_NNJJTd","estimated_shipping_jccxdG","reviews_wbqVgr"],"settings":{"enable_sticky_info":true,"display_variant_image_first":true,"disable_prepend":false,"media_size":"small","constrain_to_viewport":true,"media_fit":"cover","gallery_layout":"thumbnail_slider","media_position":"left","image_zoom":"lightbox","hide_variants":false,"desktop_thumbnails_count":4,"video_player":"play_btn","enable_video_looping":false,"autoplay_videos_pause_btn":true,"play_btn_color_scheme":"background-1","mobile_thumbnails":"columns","mobile_media_corner_radius":0,"mobile_spacing":true,"mobile_preview_media":true,"mobile_thumbnails_count":5,"mobile_pagination":"dots_under","hide_arrows":true,"dots_color_scheme":"inverse","trust_badge_position":"top-right","trust_badge_size":"small","mobile_padding_top":0,"mobile_padding_bottom":100,"desktop_padding_top":32,"desktop_padding_bottom":32}},"collapsible_content_VV38cX":{"type":"collapsible-content","blocks":{"collapsible_row_GgAVt4":{"type":"collapsible_row","settings":{"heading":"Product Features","icon":"none","row_content":"<h5>Thoughtfully designed to keep your furry friends happy and comfortable, this product offers both quality and practicality.<\/h5><p><\/p>","page":"test"}},"collapsible_row_6Nmk66":{"type":"collapsible_row","settings":{"heading":"How to Use","icon":"none","row_content":"<h5>Simple to set up and use. Follow the easy instructions to give your pet the care they deserve.<\/h5><p><\/p>","page":""}},"collapsible_row_9LVmNr":{"type":"collapsible_row","settings":{"heading":"Why You'll Love It","icon":"none","row_content":"<h5>This product is all about convenience, comfort, and joy—for both you and your pet. Perfect for any pet owner.<\/h5>","page":""}}},"block_order":["collapsible_row_GgAVt4","collapsible_row_6Nmk66","collapsible_row_9LVmNr"],"settings":{"caption":"","heading":"","heading_size":"h2","heading_alignment":"center","layout":"none","color_scheme":"background-1","container_color_scheme":"inverse","open_first_collapsible_row":true,"image_ratio":"adapt","desktop_layout":"image_second","padding_top":36,"padding_bottom":36,"custom_colors_background":"#58d51d","custom_gradient_background":"","custom_colors_text":"#2e2a39","custom_contaner_colors_background":"#20a3df","custom_container_gradient_background":"","custom_contaner_colors_text":"#dd1d1d"}},"wd_section_divider_WXKyLK":{"type":"wd-section-divider","settings":{"divider_shape":"wavy","divider_color_top":"#ffffff","divider_color_bottom":"#f5c05c","padding_top_desktop":40,"padding_bottom_desktop":40,"padding_top_mobile":40,"padding_bottom_mobile":40,"margin_top":0,"margin_bottom":0,"max_height_desktop":100,"max_height_mobile":100}},"rich_text_bNLfFV":{"type":"rich-text","blocks":{"heading_q6DNTE":{"type":"heading","settings":{"heading":"<p>Make Your Pet Happy!<\/p>","heading_size":"h2"}},"text_tndAAD":{"type":"text","settings":{"text":"<h5>Keeping your pet happy is all about meeting their physical, mental, and emotional needs. Spend quality time with them by playing interactive games, going on walks, or simply cuddling. Provide a variety of toys to keep them entertained and stimulated, as boredom can lead to destructive behavior. Make sure their diet is balanced and includes treats for special moments. Regular grooming and a cozy space where they feel safe also go a long way in ensuring their happiness. A happy pet isn’t just about products; it’s about love, care, and attention!<\/h5>"}},"button_Y6NJMB":{"type":"button","settings":{"button_label":"","button_link":"","button_style_secondary":false,"button_label_2":"","button_link_2":"","button_style_secondary_2":false}}},"block_order":["heading_q6DNTE","text_tndAAD","button_Y6NJMB"],"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"custom","full_width":true,"padding_top":40,"padding_bottom":52,"custom_colors_background":"#f5c05c","custom_gradient_background":"","custom_colors_text":"#ffffff","custom_colors_solid_button_background":"#dd1d1d","custom_colors_solid_button_text":"#ffffff"}},"wd_section_divider_CPLjpt":{"type":"wd-section-divider","settings":{"divider_shape":"wavy","divider_color_top":"#f5c05c","divider_color_bottom":"#f3f3f3","padding_top_desktop":40,"padding_bottom_desktop":40,"padding_top_mobile":40,"padding_bottom_mobile":40,"margin_top":0,"margin_bottom":0,"max_height_desktop":100,"max_height_mobile":100}},"ds_comparison_table_xaDNwU":{"type":"ds-comparison-table","blocks":{"row_M4kCWU":{"type":"row","settings":{"benefit":"Quiet, Stress-Free Operation","us":true,"others":false}},"row_Ey9D8Q":{"type":"row","settings":{"benefit":"Cordless Convenience","us":true,"others":false}},"row_9j897a":{"type":"row","settings":{"benefit":"All-in-One Functionality","us":true,"others":false}}},"block_order":["row_M4kCWU","row_Ey9D8Q","row_9j897a"],"settings":{"title":"","heading_size":"h2","text":"","button_label":"","link":"","button_style_secondary":false,"color_scheme":"custom","layout":"table_second","benefit_color_scheme":"background-1","checkmark_color":"#7cbf1e","icon_cells_color_scheme":"background-1","us_label":"Our brand","us_label_size":12,"logo_width":90,"mobile_logo_width":60,"others_label":"Others","others_label_size":12,"others_logo_width":90,"others_mobile_logo_width":60,"padding_top":36,"padding_bottom":36,"custom_colors_background":"#f3f3f3","custom_gradient_background":"","custom_colors_text":"#2e2a39","custom_colors_solid_button_background":"#ffffff","custom_colors_solid_button_text":"#b71cec","custom_colors_outline_button":"#34dd1d"}},"results_bTnYR4":{"type":"results","blocks":{"row_VPaDh3":{"type":"row","settings":{"percentage":94,"row_text":"<h5>Our pet shop has everything I need for my furry friend! From high-quality food to cozy beds and fun toys, I know I’m getting the best for my pet. Every product feels carefully selected with their happiness and health in mind<\/h5>"}},"row_9JBPWD":{"type":"row","settings":{"percentage":84,"row_text":"<h5>The delivery service is incredibly fast and reliable! I never have to worry about running out of essentials. Whether it’s a last-minute order or a new treat for my pup, my items always arrive quickly and hassle-free. It’s such a relief!<\/h5>"}},"row_Gzyxpt":{"type":"row","settings":{"percentage":78,"row_text":"<h5>The staff here are amazing! They’re so knowledgeable and always ready to help with advice and recommendations. I feel confident shopping here because they genuinely care about my pet’s well-being. This is my go-to store!<\/h5>"}}},"block_order":["row_VPaDh3","row_9JBPWD","row_Gzyxpt"],"settings":{"title":"What Our Customers Love about our store","heading_size":"h2","text":"","color_scheme":"custom","layout":"results_second","results_headline":"","results_headline_size":"h3","results_headline_alignment":"left","caption":"","button_label":"","link":"","button_style_secondary":false,"padding_top":24,"padding_bottom":24,"custom_colors_background":"#ffffff","custom_gradient_background":"","custom_colors_text":"#2e2a39","custom_colors_accent":"#f5c05c","custom_colors_solid_button_background":"#371691","custom_colors_solid_button_text":"#dd1d1d","custom_colors_outline_button":"#dd1d1d"}},"wd_section_divider_bUhFHB":{"type":"wd-section-divider","settings":{"divider_shape":"wavy","divider_color_top":"#ffffff","divider_color_bottom":"#f3f3f3","padding_top_desktop":40,"padding_bottom_desktop":40,"padding_top_mobile":40,"padding_bottom_mobile":40,"margin_top":0,"margin_bottom":0,"max_height_desktop":100,"max_height_mobile":100}}},"order":["related-products","main","collapsible_content_VV38cX","wd_section_divider_WXKyLK","rich_text_bNLfFV","wd_section_divider_CPLjpt","ds_comparison_table_xaDNwU","results_bTnYR4","wd_section_divider_bUhFHB"]}
+{
+  "sections": {
+    "calm_hero": {
+      "type": "calm-hero",
+      "settings": {
+        "badge": "El estándar de lujo en cuidado emocional canino",
+        "heading": "Un abrazo constante de calma para tu compañero más fiel.",
+        "subtext": "Collar de feromonas premium diseñado para disipar el estrés, los miedos y la ansiedad por separación de manera 100% natural.",
+        "cta_label": "Regálale tranquilidad hoy",
+        "trust_1": "Hipoalergénico",
+        "trust_2": "Recomendado por Etólogos",
+        "trust_3": "Envío Delicado",
+        "padding_top": 100,
+        "padding_bottom": 80
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "text_size": "h2",
+            "title_alignment": "left",
+            "uppercase_title": false,
+            "margin_top": 0,
+            "margin_bottom": 3
+          }
+        },
+        "rating_stars": {
+          "type": "rating_stars",
+          "settings": {
+            "rating": 4.9,
+            "star_color": "#C8A97E",
+            "bg_stars_style": "full",
+            "bg_star_color": "#E6E2DC",
+            "label": "(2.847 Reseñas)",
+            "size": 12,
+            "alignment": "flex-start",
+            "margin_top": 0,
+            "margin_bottom": 12
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "layout": "price_second",
+            "price_color": "text",
+            "compare_price_color": "accent-1",
+            "hide_sale_badge": true,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_types": "pills",
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {
+            "enable_quantity_discounts": true,
+            "headline": "Ahorra en pack familiar",
+            "preselected": "option_1",
+            "display_badge": "option_2",
+            "badge_text": "Más popular",
+            "enable_variant_selectors": false,
+            "color_scheme": "outline-button",
+            "option_1_quantity": 1,
+            "option_1_caption": "Un collar",
+            "option_2_quantity": 2,
+            "option_2_caption": "Tú ahorras [amount_saved]",
+            "option_2_percentage_off_text": "10",
+            "option_3_quantity": 3,
+            "option_3_caption": "Tú ahorras [amount_saved]",
+            "option_3_percentage_off_text": "15",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "skip_cart": false,
+            "uppercase_text": false,
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "alignment": "center"
+          }
+        },
+        "payment_badges": {
+          "type": "payment_badges",
+          "settings": {
+            "enabled_payment_types": "american_express, apple_pay, google_pay, master, paypal, shopify_pay, visa",
+            "margin_top": 6,
+            "margin_bottom": 6
+          }
+        },
+        "emoji_benefits": {
+          "type": "emoji_benefits",
+          "settings": {
+            "benefits": "<p>🐾 Efecto en menos de 1 hora<br/><br/>🌿 100% Natural · Sin fármacos<br/><br/>✨ Diseño premium · 30 días</p>",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "rating_stars",
+        "price",
+        "variant_picker",
+        "emoji_benefits",
+        "quantity_selector",
+        "buy_buttons",
+        "payment_badges"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "display_variant_image_first": true,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "columns",
+        "mobile_media_corner_radius": 0,
+        "mobile_spacing": true,
+        "mobile_preview_media": true,
+        "mobile_thumbnails_count": 4,
+        "mobile_pagination": "dots_under",
+        "hide_arrows": false,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 60,
+        "desktop_padding_top": 40,
+        "desktop_padding_bottom": 40
+      }
+    },
+    "calm_problem": {
+      "type": "calm-problem",
+      "blocks": {
+        "card_1": {
+          "type": "card",
+          "settings": {
+            "icon": "door",
+            "title": "La ausencia",
+            "text": "Tu perro llora, ladra y camina inquieto cada vez que te ve prepararte para salir. Su angustia llena la casa incluso cuando ya no estás."
+          }
+        },
+        "card_2": {
+          "type": "card",
+          "settings": {
+            "icon": "storm",
+            "title": "Los estruendos",
+            "text": "Tormentas, fuegos artificiales, ruidos inesperados lo hacen temblar incontrolablemente. Busca refugio bajo la cama sin encontrar calma."
+          }
+        },
+        "card_3": {
+          "type": "card",
+          "settings": {
+            "icon": "heart",
+            "title": "El estrés cotidiano",
+            "text": "Cambios de entorno, adopciones recientes o hiperactividad sostenida que agota tanto a tu compañero como a ti."
+          }
+        }
+      },
+      "block_order": ["card_1", "card_2", "card_3"],
+      "settings": {
+        "eyebrow": "¿Lo reconoces?",
+        "heading": "¿Sientes que su corazón se acelera cuando te preparas para salir?"
+      }
+    },
+    "calm_solution": {
+      "type": "calm-solution",
+      "settings": {
+        "tag": "Tecnología DAP · Feromonas de Apaciguamiento",
+        "heading": "Presentamos el Collar de Calma Absoluta: El refugio de feromonas de tu perro.",
+        "text": "El calor corporal de tu perro activa suavemente la difusión de la feromona análoga a la materna, creando una burbuja invisible de bienestar que lo acompaña a donde vaya. Efecto continuo durante 30 días sin interrupciones.",
+        "quote": "Las feromonas de apaciguamiento canino (DAP) son moléculas idénticas a las que libera la madre durante la lactancia, reconocidas por el órgano vomeronasal del perro como señales innatas de seguridad absoluta."
+      }
+    },
+    "calm_features": {
+      "type": "calm-features",
+      "blocks": {
+        "f1": { "type": "feature", "settings": { "icon": "clock", "title": "Efecto Terapéutico 30 Días", "text": "Difusión constante durante 30 días completos con una sola aplicación, sin interrupciones ni recambios." } },
+        "f2": { "type": "feature", "settings": { "icon": "feather", "title": "Ergonomía de Alta Gama", "text": "Material ultrasuave aterciopelado que no daña el pelaje ni causa fricción en la piel sensible de tu mascota." } },
+        "f3": { "type": "feature", "settings": { "icon": "droplet", "title": "Resistente al Agua", "text": "Mantiene su efectividad durante el baño diario y caminatas bajo la lluvia ligera sin perder potencia." } },
+        "f4": { "type": "feature", "settings": { "icon": "adjustments", "title": "Ajuste de Precisión Universal", "text": "Sistema de cierre elegante adaptable desde cachorros hasta razas grandes de cualquier tamaño." } },
+        "f5": { "type": "feature", "settings": { "icon": "shield", "title": "100% Hipoalergénico", "text": "Materiales de grado médico certificados, libres de toxinas, metales pesados o compuestos sintéticos agresivos." } },
+        "f6": { "type": "feature", "settings": { "icon": "sun", "title": "Diseño Estético Premium", "text": "Acabados mate y herrajes pulidos que complementan la belleza natural de tu perro como un accesorio de diseño." } }
+      },
+      "block_order": ["f1", "f2", "f3", "f4", "f5", "f6"],
+      "settings": {
+        "eyebrow": "Por qué es diferente",
+        "heading": "Características y Beneficios Premium",
+        "subtext": "Cada detalle ha sido diseñado para garantizar la máxima eficacia, comodidad y elegancia."
+      }
+    },
+    "calm_how": {
+      "type": "calm-how",
+      "blocks": {
+        "step_1": { "type": "step", "settings": { "title": "Coloca y Ajusta", "text": "Desliza el collar alrededor de su cuello dejando el espacio cómodo de dos dedos entre el collar y la piel." } },
+        "step_2": { "type": "step", "settings": { "title": "Corta el Excedente", "text": "Retira con tijeras la sección sobrante para una estética limpia y pulcra, dejando el collar perfectamente ajustado." } },
+        "step_3": { "type": "step", "settings": { "title": "Permite que Actúe", "text": "El calor natural de su cuerpo iniciará la liberación de calma en menos de una hora. Protección 24/7 automática." } }
+      },
+      "block_order": ["step_1", "step_2", "step_3"],
+      "settings": {
+        "eyebrow": "Tan simple como el amor",
+        "heading": "Cómo Funciona en 3 Pasos",
+        "subtext": "No requiere configuración especial ni conocimientos técnicos. Solo amor y un collar."
+      }
+    },
+    "calm_timeline": {
+      "type": "calm-timeline",
+      "blocks": {
+        "m1": { "type": "milestone", "settings": { "label": "Primeras horas", "title": "Relajación inicial visible", "text": "Reducción de conductas de alerta, menos paseos ansiosos por la casa y mayor disposición al descanso profundo." } },
+        "m2": { "type": "milestone", "settings": { "label": "Semana 1", "title": "Disminución notable del llanto", "text": "Los episodios de llanto al quedarse solos se reducen significativamente. Mayor facilidad para conciliar el sueño." } },
+        "m3": { "type": "milestone", "settings": { "label": "Día 30", "title": "Balance emocional generalizado", "text": "Estado generalizado de equilibrio emocional, confianza recuperada ante estímulos externos y mayor armonía familiar." } }
+      },
+      "block_order": ["m1", "m2", "m3"],
+      "settings": {
+        "eyebrow": "Resultados reales",
+        "heading": "Tu viaje hacia la calma, hito a hito.",
+        "subtext": "Cada perro es único. Los tiempos son orientativos basados en miles de casos de éxito documentados."
+      }
+    },
+    "calm_testimonials": {
+      "type": "calm-testimonials",
+      "blocks": {
+        "r1": {
+          "type": "review",
+          "settings": {
+            "text": "Después de probar pastillas, sprays y hasta un chaleco ansioso, nada funcionaba para Mochi. Desde la primera semana con el collar, mis vecinos me preguntaron si había adoptado un perro nuevo. Duerme toda la noche, no destruye nada y me espera tranquilo en el sofá. Es literalmente magia de feromonas.",
+            "name": "Valentina R.",
+            "location": "Madrid, España",
+            "dog": "Mochi, Maltés · 3 años"
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "text": "El día de San Juan era una pesadilla para Luna. Este año, con el collar puesto, se quedó en el sofá viendo la tele conmigo. Literal. No me lo creía hasta que lo vi. El material es precioso y no le molesta nada en el cuello.",
+            "name": "Carmen S.",
+            "location": "Barcelona, España",
+            "dog": "Luna, Galgo · 5 años"
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "text": "Adopté a Bruno hace 4 meses y la ansiedad por separación era severa. Con el collar, empecé a hacer salidas cortas que se convirtieron en horas enteras sin incidentes. El diseño es tan bonito que hasta me hacen preguntas en el parque.",
+            "name": "María José L.",
+            "location": "Valencia, España",
+            "dog": "Bruno, Mezcla · 2 años"
+          }
+        }
+      },
+      "block_order": ["r1", "r2", "r3"],
+      "settings": {
+        "eyebrow": "Historias reales de transformación",
+        "heading": "Lo que dicen quienes ya lo viven.",
+        "rating": "4.9",
+        "review_count": "+2.847 familias felices"
+      }
+    },
+    "calm_compare": {
+      "type": "calm-compare",
+      "blocks": {
+        "row_1": { "type": "row", "settings": { "label": "Tecnología DAP con feromonas análogas a las maternas", "us": true, "others": false } },
+        "row_2": { "type": "row", "settings": { "label": "Efecto continuo 30 días sin recambios", "us": true, "others": false } },
+        "row_3": { "type": "row", "settings": { "label": "Materiales hipoalergénicos de grado médico", "us": true, "others": false } },
+        "row_4": { "type": "row", "settings": { "label": "Diseño estético apto para el hogar premium", "us": true, "others": false } },
+        "row_5": { "type": "row", "settings": { "label": "Resistente al agua certificado", "us": true, "others": false } },
+        "row_6": { "type": "row", "settings": { "label": "Sin sedantes ni fármacos", "us": true, "others": true } },
+        "row_7": { "type": "row", "settings": { "label": "Embalaje premium ecológico", "us": true, "others": false } }
+      },
+      "block_order": ["row_1", "row_2", "row_3", "row_4", "row_5", "row_6", "row_7"],
+      "settings": {
+        "eyebrow": "La diferencia es clara",
+        "heading": "No todos los collares son iguales.",
+        "col_feature": "Característica",
+        "col_us": "Collar de Calma",
+        "col_others": "Marcas genéricas"
+      }
+    },
+    "calm_faq": {
+      "type": "calm-faq",
+      "blocks": {
+        "faq_1": { "type": "faq", "settings": { "question": "¿Es seguro para perros de todas las edades?", "answer": "Sí. El collar es apto para perros desde cachorros recién destetados (a partir de las 8 semanas) hasta adultos mayores. Las feromonas sintéticas son una réplica exacta de las naturales, por lo que no interfieren con ningún proceso biológico." } },
+        "faq_2": { "type": "faq", "settings": { "question": "¿Interfiere con otros tratamientos veterinarios o collares antiparasitarios?", "answer": "No. El collar de feromonas no contiene principios activos farmacológicos. Actúa exclusivamente a través del sistema olfativo canino, por lo que es compatible con collares antiparasitarios, pipetas, medicación veterinaria o cualquier otro tratamiento." } },
+        "faq_3": { "type": "faq", "settings": { "question": "¿Tiene algún aroma perceptible para los humanos?", "answer": "No, en absoluto. Las feromonas de apaciguamiento canino (DAP) son detectadas únicamente por el órgano vomeronasal del perro. Para ti y el resto de la familia, el collar será completamente inodoro e imperceptible." } },
+        "faq_4": { "type": "faq", "settings": { "question": "¿Cuánto tiempo tarda en hacer efecto?", "answer": "La mayoría de los perros muestran relajación inicial en las primeras 1 a 3 horas. Los efectos más notables sobre comportamientos específicos suelen observarse a partir de los 7 días de uso continuado." } },
+        "faq_5": { "type": "faq", "settings": { "question": "¿Puedo usarlo en perros pequeños y razas grandes por igual?", "answer": "Sí. El sistema de ajuste preciso con excedente cortable permite adaptarlo a cualquier tamaño de cuello, desde chihuahuas hasta Golden Retrievers y Pastores Alemanes." } }
+      },
+      "block_order": ["faq_1", "faq_2", "faq_3", "faq_4", "faq_5"],
+      "settings": {
+        "eyebrow": "Resolvemos tus dudas",
+        "heading": "Preguntas Frecuentes",
+        "subtext": "Toda la información que necesitas para tomar la mejor decisión para tu compañero."
+      }
+    },
+    "calm_guarantee": {
+      "type": "calm-guarantee",
+      "blocks": {
+        "g1": { "type": "item", "settings": { "text": "30 días para comprobar los resultados, sin presión ni condiciones ocultas." } },
+        "g2": { "type": "item", "settings": { "text": "Atención personalizada de guante blanco si tienes cualquier duda o incidencia." } },
+        "g3": { "type": "item", "settings": { "text": "Gestión rápida y empática. Porque tu tranquilidad también nos importa a nosotros." } }
+      },
+      "block_order": ["g1", "g2", "g3"],
+      "settings": {
+        "eyebrow": "Sin letra pequeña",
+        "heading": "Nuestra Promesa de Paz Mental",
+        "text": "Si dentro de los primeros 30 días de uso continuo no observas cambios perceptibles en la conducta de tu perro, nos ponemos en contacto contigo de forma personal para encontrar la mejor solución. No hay formularios fríos ni procesos complicados. Solo cuidado real, de persona a persona."
+      }
+    },
+    "calm_cta": {
+      "type": "calm-cta",
+      "settings": {
+        "price": "34,95 €",
+        "price_note": "Protección completa durante 30 días · IVA incluido",
+        "cta_label": "Regálale la calma que merece",
+        "footnote": "Procesamos tu pedido con el mismo cuidado con el que tú cuidas a tu compañero. Envío en embalaje premium en 2–4 días hábiles.",
+        "sticky_title": "Collar de Calma Absoluta"
+      }
+    }
+  },
+  "order": [
+    "calm_hero",
+    "main",
+    "calm_problem",
+    "calm_solution",
+    "calm_features",
+    "calm_how",
+    "calm_timeline",
+    "calm_testimonials",
+    "calm_compare",
+    "calm_faq",
+    "calm_guarantee",
+    "calm_cta"
+  ]
+}

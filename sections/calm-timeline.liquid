@@ -1,0 +1,111 @@
+{{ 'calm-landing.css' | asset_url | stylesheet_tag }}
+
+<section class="calm-section calm-timeline">
+  <div class="calm-container">
+
+    <div class="calm-timeline__header">
+      <span class="calm-eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="calm-h2" style="margin-top: 12px;">{{ section.settings.heading }}</h2>
+      {%- if section.settings.subtext != blank -%}
+        <p class="calm-lead" style="margin-top: 12px;">{{ section.settings.subtext }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="calm-timeline__track">
+      {%- for block in section.blocks -%}
+        <div class="calm-timeline__item" {{ block.shopify_attributes }}>
+          <div class="calm-timeline__dot"></div>
+          <span class="calm-timeline__label">{{ block.settings.label }}</span>
+          <div class="calm-timeline__title">{{ block.settings.title }}</div>
+          <p class="calm-body">{{ block.settings.text }}</p>
+        </div>
+      {%- endfor -%}
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Calm · Timeline",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Resultados reales"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Tu viaje hacia la calma, hito a hito."
+    },
+    {
+      "type": "textarea",
+      "id": "subtext",
+      "label": "Subtext",
+      "default": "Cada perro es único. Los tiempos son orientativos y basados en miles de casos de éxito documentados."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "milestone",
+      "name": "Milestone",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Time label",
+          "default": "Primeras horas"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Milestone title",
+          "default": "Relajación inicial visible"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Description",
+          "default": "Reducción de conductas de alerta, menos paseos ansiosos por la casa y mayor disposición al descanso."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Calm · Timeline",
+      "blocks": [
+        {
+          "type": "milestone",
+          "settings": {
+            "label": "Primeras horas",
+            "title": "Relajación inicial visible",
+            "text": "Reducción de conductas de alerta, menos paseos ansiosos por la casa y mayor disposición al descanso profundo."
+          }
+        },
+        {
+          "type": "milestone",
+          "settings": {
+            "label": "Semana 1",
+            "title": "Disminución notable del llanto",
+            "text": "Los episodios de llanto al quedarse solos se reducen significativamente. Mayor facilidad para conciliar el sueño profundo y sostenido."
+          }
+        },
+        {
+          "type": "milestone",
+          "settings": {
+            "label": "Día 30",
+            "title": "Balance emocional generalizado",
+            "text": "Un estado generalizado de equilibrio emocional, confianza recuperada ante estímulos externos y mayor armonía en el hogar para toda la familia."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

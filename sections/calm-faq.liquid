@@ -1,0 +1,153 @@
+{{ 'calm-landing.css' | asset_url | stylesheet_tag }}
+
+<section class="calm-section calm-faq">
+  <div class="calm-container">
+
+    <div class="calm-faq__header">
+      <span class="calm-eyebrow">{{ section.settings.eyebrow }}</span>
+      <h2 class="calm-h2" style="margin-top: 12px;">{{ section.settings.heading }}</h2>
+      {%- if section.settings.subtext != blank -%}
+        <p class="calm-lead" style="margin-top: 12px;">{{ section.settings.subtext }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="calm-faq__list" id="calm-faq-{{ section.id }}">
+      {%- for block in section.blocks -%}
+        <div class="calm-faq__item" {{ block.shopify_attributes }}>
+
+          <button class="calm-faq__btn" type="button" aria-expanded="false">
+            <span>{{ block.settings.question }}</span>
+            <span class="calm-faq__icon" aria-hidden="true">
+              <svg viewBox="0 0 12 12">
+                <line x1="6" y1="1" x2="6" y2="11"/>
+                <line x1="1" y1="6" x2="11" y2="6"/>
+              </svg>
+            </span>
+          </button>
+
+          <div class="calm-faq__answer" role="region">
+            <div class="calm-faq__answer-inner">
+              <p class="calm-faq__answer-text">{{ block.settings.answer }}</p>
+            </div>
+          </div>
+
+        </div>
+      {%- endfor -%}
+    </div>
+
+  </div>
+</section>
+
+<script>
+(function () {
+  var list = document.getElementById('calm-faq-{{ section.id }}');
+  if (!list) return;
+
+  list.querySelectorAll('.calm-faq__btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.calm-faq__item');
+      var isOpen = item.classList.contains('calm-open');
+
+      list.querySelectorAll('.calm-faq__item.calm-open').forEach(function (open) {
+        open.classList.remove('calm-open');
+        open.querySelector('.calm-faq__btn').setAttribute('aria-expanded', 'false');
+      });
+
+      if (!isOpen) {
+        item.classList.add('calm-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Calm · FAQ",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Resolvemos tus dudas"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Preguntas Frecuentes"
+    },
+    {
+      "type": "textarea",
+      "id": "subtext",
+      "label": "Subtext",
+      "default": "Toda la información que necesitas para tomar la mejor decisión para tu compañero."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "FAQ item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "¿Es seguro para perros de todas las edades?"
+        },
+        {
+          "type": "textarea",
+          "id": "answer",
+          "label": "Answer",
+          "default": "Sí. El collar es apto para perros desde cachorros recién destetados (a partir de las 8 semanas) hasta adultos mayores. Las feromonas sintéticas que utiliza son una réplica exacta de las naturales, por lo que no interfieren con ningún proceso biológico. En perros con condiciones médicas preexistentes, recomendamos siempre consultar al veterinario de confianza."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Calm · FAQ",
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "¿Es seguro para perros de todas las edades?",
+            "answer": "Sí. El collar es apto para perros desde cachorros recién destetados (a partir de las 8 semanas) hasta adultos mayores. Las feromonas sintéticas que utiliza son una réplica exacta de las naturales, por lo que no interfieren con ningún proceso biológico. En perros con condiciones médicas preexistentes, recomendamos siempre consultar al veterinario de confianza."
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "¿Interfiere con otros tratamientos veterinarios o collares antiparasitarios?",
+            "answer": "No. El collar de feromonas no contiene principios activos farmacológicos ni medicamentos. Actúa exclusivamente a través del sistema olfativo canino (órgano vomeronasal), por lo que puede usarse perfectamente de forma simultánea con collares antiparasitarios, pipetas, medicación veterinaria o cualquier otro tratamiento en curso."
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "¿Tiene algún aroma perceptible para los humanos?",
+            "answer": "No, en absoluto. Las feromonas de apaciguamiento canino (DAP) son detectadas únicamente por el órgano vomeronasal del perro, una estructura sensorial especializada que los humanos no poseemos. Para ti y el resto de la familia, el collar será completamente inodoro e imperceptible."
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "¿Cuánto tiempo tarda en hacer efecto?",
+            "answer": "La mayoría de los perros muestran una relajación inicial en las primeras 1 a 3 horas tras colocar el collar. Los efectos más notables sobre comportamientos específicos como el llanto por separación suelen observarse a partir de los 7 días de uso continuado. Para resultados óptimos y duraderos, recomendamos el uso de al menos 4 semanas."
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "¿Puedo usarlo en perros pequeños y razas grandes por igual?",
+            "answer": "Sí. El collar cuenta con un sistema de ajuste preciso con excedente cortable que permite adaptarlo a cualquier tamaño de cuello, desde chihuahuas y Yorkshire hasta Golden Retrievers, Pastores Alemanes y Labrador. Consulta nuestra guía de tallas en la sección de detalles del producto para encontrar el tamaño correcto."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

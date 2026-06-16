@@ -1,0 +1,148 @@
+{{ 'calm-landing.css' | asset_url | stylesheet_tag }}
+
+<section class="calm-section calm-cta">
+  <div class="calm-container">
+    <div class="calm-cta__inner">
+
+      <div class="calm-cta__box">
+        {%- if section.settings.image != blank -%}
+          {{
+            section.settings.image
+            | image_url: width: 400
+            | image_tag: loading: 'lazy', class: 'calm-cta__product-img', alt: section.settings.image.alt
+          }}
+        {%- elsif product.featured_image -%}
+          {{
+            product.featured_image
+            | image_url: width: 400
+            | image_tag: loading: 'lazy', class: 'calm-cta__product-img', alt: product.title
+          }}
+        {%- endif -%}
+
+        <span class="calm-cta__price">{{ section.settings.price }}</span>
+        <span class="calm-cta__price-note">{{ section.settings.price_note }}</span>
+
+        {%- if section.settings.cta_label != blank -%}
+          <a href="{{ section.settings.cta_link }}" class="calm-btn calm-btn--primary" style="width: 100%; max-width: 340px;">
+            {{ section.settings.cta_label }}
+          </a>
+        {%- endif -%}
+
+        <div class="calm-cta__trust-row">
+          <span class="calm-cta__trust-item">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Pago seguro
+          </span>
+          <span class="calm-cta__trust-item">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Envío discreto
+          </span>
+          <span class="calm-cta__trust-item">
+            <svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+            30 días de garantía
+          </span>
+        </div>
+      </div>
+
+      <p class="calm-body" style="text-align: center; max-width: 400px; margin: 0 auto;">
+        {{ section.settings.footnote }}
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- Sticky Add-to-Cart Bar -->
+<div class="calm-sticky" id="calm-sticky-{{ section.id }}" aria-hidden="true">
+  <div>
+    <span class="calm-sticky__text">{{ section.settings.sticky_title }}</span>
+    <span class="calm-sticky__sub">{{ section.settings.price }}</span>
+  </div>
+  {%- if section.settings.cta_label != blank -%}
+    <a href="{{ section.settings.cta_link }}" class="calm-btn calm-btn--primary">
+      {{ section.settings.cta_label }}
+    </a>
+  {%- endif -%}
+</div>
+
+<script>
+(function () {
+  var bar = document.getElementById('calm-sticky-{{ section.id }}');
+  if (!bar) return;
+
+  var hero = document.querySelector('.calm-hero');
+  if (!hero) return;
+
+  var observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) {
+          bar.classList.add('calm-visible');
+          bar.removeAttribute('aria-hidden');
+        } else {
+          bar.classList.remove('calm-visible');
+          bar.setAttribute('aria-hidden', 'true');
+        }
+      });
+    },
+    { threshold: 0.1 }
+  );
+
+  observer.observe(hero);
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Calm · Final CTA",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Product / packaging image"
+    },
+    {
+      "type": "text",
+      "id": "price",
+      "label": "Price text",
+      "default": "34,95 €"
+    },
+    {
+      "type": "text",
+      "id": "price_note",
+      "label": "Price note",
+      "default": "Protección completa durante 30 días · IVA incluido"
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "Button label",
+      "default": "Regálale la calma que merece"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "Button link"
+    },
+    {
+      "type": "textarea",
+      "id": "footnote",
+      "label": "Footnote",
+      "default": "Procesamos tu pedido con el mismo cuidado con el que tú cuidas a tu compañero. Envío en embalaje premium en 2–4 días hábiles."
+    },
+    {
+      "type": "text",
+      "id": "sticky_title",
+      "label": "Sticky bar product name",
+      "default": "Collar de Calma Absoluta"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Calm · Final CTA"
+    }
+  ]
+}
+{% endschema %}
